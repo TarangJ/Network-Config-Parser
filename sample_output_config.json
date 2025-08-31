@@ -1,0 +1,31 @@
+{
+  "hostname": "Router1",
+  "interfaces": {
+    "GigabitEthernet0/0": {
+      "ip": "192.168.1.1",
+      "mask": "255.255.255.0",
+      "status": "up"
+    },
+    "GigabitEthernet0/1": {
+      "ip": "10.0.0.1",
+      "mask": "255.255.255.0",
+      "status": "down"
+    }
+  },
+  "routes": [
+    {
+      "destination": "0.0.0.0",
+      "mask": "0.0.0.0",
+      "next_hop": "192.168.1.254"
+    },
+    {
+      "destination": "172.16.0.0",
+      "mask": "255.255.0.0",
+      "next_hop": "10.0.0.254"
+    }
+  ],
+  "access_lists": [
+    "access-list 1 permit 192.168.1.0 0.0.0.255",
+    "access-list 1 deny any"
+  ]
+}
