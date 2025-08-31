@@ -1,0 +1,10 @@
+# requirements.txt
+# Dependencies for Network Config Parser
+# Tested with Python 3.9+ (should work on 3.8–3.12)
+
+# Standard library only (json, argparse, os, sys)
+# No external dependencies required for basic parsing.
+
+# Optional: Uncomment and install if you expand functionality
+# netmiko==4.3.0   # For SSH connections to network devices
+# paramiko==3.4.0  # For secure SSH/SFTP operations
