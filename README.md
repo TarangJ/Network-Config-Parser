@@ -7,11 +7,12 @@ A simple Python tool that parses Cisco-style show running-config outputs and ext
   - Access Lists
 The extracted information is saved as a structured JSON file for easier use in automation, audits, or documentation.
 
-  Project structure:
+## Project Structure
 .
-├── parser.py          # Main script
-├── router1.txt        # Sample input (show running-config)
-└── config.json        # Sample output (parsed JSON)
+├── parser.py # Main script
+├── router1.txt # Sample input (show running-config)
+└── config.json # Sample output (parsed JSON)
+
 
 Usage :
 
