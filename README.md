@@ -30,8 +30,8 @@ python3 parser.py -i router1.txt -o config.json
 
 1. Clone the Repository
 ```
-git clone https://github.com/<your-username>/network-config-parser.git
-cd network-config-parser
+git clone https://github.com/TarangJ/Network-Config-Parser.git
+cd Network-Config-Parser
 ```
 2. Create Virtual Environment (recommended)
 ```
